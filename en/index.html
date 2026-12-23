@@ -12,10 +12,10 @@
 <meta property="og:description" content="Cybersecurity, networks, embedded systems and graphic design.">
 <meta property="og:image" content="https://cybermindgold.github.io/images/apercu.jpg">
 <script>
-// Chosen theme, else the device's. Placed here to avoid a flash on load.
+// Dark by default, unless the visitor already chose. Placed here to avoid a flash on load.
 let theme = null;
 try { theme = localStorage.getItem("theme"); } catch {}
-document.documentElement.dataset.theme = theme || (matchMedia("(prefers-color-scheme: light)").matches ? "clair" : "sombre");
+document.documentElement.dataset.theme = theme || "sombre";
 </script>
 <link rel="alternate" hreflang="fr" href="https://cybermindgold.github.io/">
 <link rel="alternate" hreflang="en" href="https://cybermindgold.github.io/en/">
