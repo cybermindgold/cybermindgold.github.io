@@ -1,0 +1,269 @@
+<!doctype html>
+<html lang="fr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Abdoul Djalilou Compaoré, élève ingénieur en cybersécurité et systèmes embarqués</title>
+<meta name="description" content="Portfolio d'Abdoul Djalilou Compaoré, élève ingénieur à l'ENSA Tétouan : réseaux, Linux, IoT et design graphique.">
+<meta name="theme-color" content="#0A1430">
+<meta property="og:type" content="website">
+<meta property="og:url" content="https://cybermindgold.github.io/">
+<meta property="og:title" content="Abdoul Djalilou Compaoré, élève ingénieur">
+<meta property="og:description" content="Cybersécurité, réseaux, systèmes embarqués et design graphique.">
+<meta property="og:image" content="https://cybermindgold.github.io/images/apercu.jpg">
+<script>
+// Thème choisi, sinon celui de l'appareil. Placé ici pour éviter un flash à l'ouverture.
+let theme = null;
+try { theme = localStorage.getItem("theme"); } catch {}
+document.documentElement.dataset.theme = theme || (matchMedia("(prefers-color-scheme: light)").matches ? "clair" : "sombre");
+</script>
+<link rel="alternate" hreflang="fr" href="https://cybermindgold.github.io/">
+<link rel="alternate" hreflang="en" href="https://cybermindgold.github.io/en/">
+<link rel="icon" type="image/png" href="images/icone.png">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=JetBrains+Mono:wght@500&family=Work+Sans:wght@400;600;700&display=swap">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<a class="evitement" href="#contenu">Aller au contenu</a>
+
+<header class="menu">
+  <span class="avancee" aria-hidden="true"></span>
+  <a class="logo" href="#accueil" aria-label="MindGold, retour à l'accueil">
+    <img class="si-sombre" src="images/logo.png" width="42" height="48" alt="">
+    <img class="si-clair" src="images/logo-clair.png" width="42" height="48" alt="">
+  </a>
+  <button class="theme" type="button" aria-label="Changer de thème">
+    <svg class="si-sombre" viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="4.5"/><path d="M12 2v2.5M12 19.5V22M2 12h2.5M19.5 12H22M4.9 4.9l1.8 1.8M17.3 17.3l1.8 1.8M4.9 19.1l1.8-1.8M17.3 6.7l1.8-1.8"/></svg>
+    <svg class="si-clair" viewBox="0 0 24 24" aria-hidden="true"><path d="M20.5 14.2A8.5 8.5 0 1 1 9.8 3.5a7 7 0 0 0 10.7 10.7z"/></svg>
+  </button>
+  <a class="langue" href="en/" hreflang="en" lang="en" aria-label="English version">EN</a>
+  <button class="ouvrir" type="button" aria-expanded="false" aria-controls="liens">Menu</button>
+  <nav id="liens" aria-label="Menu principal">
+    <a href="#projets">Projets</a>
+    <a href="#design">Design</a>
+    <a href="#competences">Compétences</a>
+    <a href="#attestations">Attestations</a>
+    <a href="#engagement">Engagement</a>
+    <a href="#contact">Contact</a>
+    <a class="bouton" href="CV_Abdoul_Djalilou_Compaore.pdf" download>Télécharger mon CV</a>
+  </nav>
+</header>
+
+<main id="contenu">
+  <section class="accueil" id="accueil">
+    <div>
+      <p class="code or">Bonjour, je suis</p>
+      <h1>Abdoul Djalilou Compaoré</h1>
+      <p class="role">Élève ingénieur<span class="curseur" aria-hidden="true">_</span></p>
+      <p class="grand">Cybersécurité, réseaux et systèmes embarqués à l'ENSA Tétouan. Je conçois des objets connectés sécurisés, j'administre des serveurs Linux, et je viens aussi du design graphique.</p>
+      <p class="grand clair">Je cherche un stage en sécurité réseau, administration de systèmes ou IoT.</p>
+      <p class="boutons">
+        <a class="bouton" href="#projets">Voir mes projets</a>
+        <a class="bouton contour" href="CV_Abdoul_Djalilou_Compaore.pdf" download>Télécharger mon CV</a>
+      </p>
+    </div>
+    <div class="orbite">
+      <svg viewBox="0 0 500 500" aria-hidden="true"><circle class="anneau" cx="250" cy="250" r="244"/><circle class="anneau" cx="250" cy="250" r="178"/><circle class="arc" cx="250" cy="250" r="211"/></svg>
+      <img src="images/portrait.webp" width="900" height="1035" alt="Abdoul Djalilou Compaoré, en costume, un ordinateur portable à la main">
+      <span class="satellite s1" aria-hidden="true">Réseaux</span>
+      <span class="satellite s2" aria-hidden="true">Linux</span>
+      <span class="satellite s3" aria-hidden="true">IoT</span>
+      <span class="satellite s4" aria-hidden="true">Design</span>
+    </div>
+  </section>
+
+  <section id="projets">
+    <h2>Projets</h2>
+
+    <ol class="pile">
+      <li>
+        <div class="visuel"><button class="video" type="button" data-video="mini-usine.mp4" aria-label="Voir la vidéo de la mini-usine">
+        <img src="images/maquette.webp" width="1300" height="1007" alt="Convoyeur miniature en carton relié à une carte ESP32-S3">
+        <span class="lecture" aria-hidden="true"></span>
+      </button></div>
+        <div class="texte">
+          <p class="code or">projet individuel · 2026</p>
+          <h3>Mini-usine IoT sécurisée</h3>
+          <p>Un convoyeur miniature piloté par un ESP32-S3. Il règle sa vitesse, repère les défauts mécaniques avec un modèle d'IA embarqué et refuse les commandes non signées.</p>
+          <ul class="etiquettes"><li>ESP32-S3</li><li>FreeRTOS</li><li>MQTT + TLS</li><li>Edge Impulse</li><li>Python</li></ul>
+          <p class="boutons">
+          <button class="bouton video" type="button" data-video="mini-usine.mp4">Voir la vidéo</button>
+          <a class="bouton contour" href="https://github.com/cybermindgold/mini-usine-iot-securisee">Code GitHub</a>
+          </p>
+        </div>
+      </li>
+      <li>
+        <div class="visuel"><img class="entiere" src="images/techcorp.webp" width="1300" height="806" loading="lazy" alt="Schéma du réseau TechCorp : trois ordinateurs reliés par ZeroTier"></div>
+        <div class="texte">
+          <p class="code or">équipe de 3 · 2026</p>
+          <h3>TechCorp : Linux dans un domaine Active Directory</h3>
+          <p>Une petite entreprise simulée. J'ai fait le réseau virtuel, le serveur Ubuntu, le pare-feu et un poste Windows.</p>
+          <ul class="etiquettes"><li>ZeroTier</li><li>SSSD</li><li>Kerberos</li><li>nftables</li></ul>
+          <a href="https://github.com/cybermindgold/techcorp-linux-active-directory">Voir le code sur GitHub<span class="cache"> : TechCorp</span></a>
+        </div>
+      </li>
+      <li>
+        <div class="visuel"><img src="images/uart.webp" width="1200" height="686" loading="lazy" alt="Dessin du circuit imprimé de la passerelle"></div>
+        <div class="texte">
+          <p class="code or">équipe de 4 · 2026</p>
+          <h3>Passerelle UART vers MQTT</h3>
+          <p>Des capteurs lus par un Arduino, puis publiés en Wi-Fi par un ESP32-S3. J'ai programmé les deux cartes.</p>
+          <ul class="etiquettes"><li>Arduino Nano</li><li>ESP32-S3</li><li>MQTT</li></ul>
+          <a href="https://github.com/cybermindgold/passerelle-uart-mqtt">Voir le code sur GitHub<span class="cache"> : passerelle</span></a>
+        </div>
+      </li>
+      <li>
+        <div class="visuel"><img class="entiere fpga" src="images/fpga.webp" width="1200" height="750" loading="lazy" alt="Schéma des six états de la serrure"></div>
+        <div class="texte">
+          <p class="code or">version personnelle · 2026</p>
+          <h3>Contrôle d'accès par code PIN sur FPGA</h3>
+          <p>Une serrure à 10 boutons qui se bloque après trois erreurs. Le sujet vient d'un projet de groupe de six.</p>
+          <ul class="etiquettes"><li>VHDL</li><li>ModelSim</li><li>Quartus</li></ul>
+          <a href="https://github.com/cybermindgold/controle-acces-pin-fpga">Voir le code sur GitHub<span class="cache"> : FPGA</span></a>
+        </div>
+      </li>
+      <li>
+        <div class="visuel"><img class="entiere alertes" src="images/alertes.webp" width="1200" height="750" loading="lazy" alt="Fenêtre de l'application d'alertes"></div>
+        <div class="texte">
+          <p class="code or">projet individuel · 2025–2026</p>
+          <h3>Système d'alertes en temps réel</h3>
+          <p>Une application Windows qui surveille sites, fichiers et services, puis prévient par e-mail.</p>
+          <ul class="etiquettes"><li>Python</li><li>PyQt6</li><li>SQLite</li></ul>
+          <a href="https://github.com/cybermindgold/alertes-temps-reel-python">Voir le code sur GitHub<span class="cache"> : alertes</span></a>
+        </div>
+      </li>
+    </ol>
+  </section>
+
+  <section class="bande" id="design">
+    <h2>Design graphique</h2>
+    <p class="grand intro">Des affiches que j'ai réalisées pour les réseaux sociaux de Dawnsoft, en 2026. Cliquez pour les agrandir.</p>
+    <div class="affiches">
+      <button class="agrandir" type="button" data-image="images/affiche-1.webp" aria-label="Agrandir : Affiche Dawnsoft pour le 8 mars"><img src="images/affiche-1.webp" width="700" height="816" loading="lazy" alt="Affiche Dawnsoft pour le 8 mars"></button>
+      <button class="agrandir" type="button" data-image="images/affiche-2.webp" aria-label="Agrandir : Affiche Dawnsoft : Rejoignez l'innovation"><img src="images/affiche-2.webp" width="700" height="816" loading="lazy" alt="Affiche Dawnsoft : Rejoignez l'innovation"></button>
+      <button class="agrandir" type="button" data-image="images/affiche-3.webp" aria-label="Agrandir : Affiche Dawnsoft : Libérez votre esprit"><img src="images/affiche-3.webp" width="700" height="816" loading="lazy" alt="Affiche Dawnsoft : Libérez votre esprit"></button>
+      <button class="agrandir" type="button" data-image="images/affiche-4.webp" aria-label="Agrandir : Affiche Dawnsoft : Happy Weekend"><img src="images/affiche-4.webp" width="700" height="816" loading="lazy" alt="Affiche Dawnsoft : Happy Weekend"></button>
+    </div>
+  </section>
+
+  <section id="competences">
+    <h2>Compétences</h2>
+    <div class="grille trois">
+      <div class="bloc"><h3>Réseaux et systèmes</h3><ul class="etiquettes"><li>TCP/IP</li><li>VLAN</li><li>Routage</li><li>Cisco</li><li>Linux (Ubuntu)</li><li>SSH</li><li>nftables</li><li>TLS</li></ul></div>
+      <div class="bloc"><h3>Systèmes embarqués</h3><ul class="etiquettes"><li>ESP32-S3</li><li>Arduino</li><li>UART</li><li>MQTT</li><li>Câblage</li><li>Capteurs</li><li>Bases de VHDL</li><li>Bases de FreeRTOS</li></ul></div>
+      <div class="bloc"><h3>Développement et design</h3><ul class="etiquettes"><li>HTML</li><li>CSS</li><li>Python</li><li>Bases de Git</li><li>Maquettes web</li><li>Affiches</li><li>Canva</li></ul></div>
+    </div>
+  </section>
+
+  <section class="bande" id="attestations">
+    <h2>Formation et attestations</h2>
+    <p class="grand intro">En cycle ingénieur à l'ENSA Tétouan, 2e année, cybersécurité et systèmes embarqués. Cliquez sur une attestation pour l'agrandir.</p>
+    <div class="grille quatre">
+      <article class="carte attestation">
+        <button class="agrandir" type="button" data-image="images/attestations/force-n-analyste.webp" aria-label="Agrandir l'attestation : Analyste en cybersécurité"><img src="images/attestations/force-n-analyste.webp" width="1200" height="848" loading="lazy" alt=""></button>
+        <div><h3>Analyste en cybersécurité</h3><p>FORCE-N, décembre 2026</p><a href="https://formation.force-n.sn/mod/customcert/verify_certificate.php?contextid=1046767&amp;code=4O4A6X8iwk&amp;qrcode=1">Vérifier<span class="cache"> : Analyste en cybersécurité</span></a></div>
+      </article>
+      <article class="carte attestation">
+        <button class="agrandir" type="button" data-image="images/attestations/force-n-junior.webp" aria-label="Agrandir l'attestation : Analyste junior en cybersécurité"><img src="images/attestations/force-n-junior.webp" width="1200" height="848" loading="lazy" alt=""></button>
+        <div><h3>Analyste junior en cybersécurité</h3><p>FORCE-N, juillet 2026</p><a href="https://formation.force-n.sn/mod/customcert/verify_certificate.php?contextid=1046689&amp;code=3KQ549SwuE&amp;qrcode=1">Vérifier<span class="cache"> : Analyste junior en cybersécurité</span></a></div>
+      </article>
+      <article class="carte attestation">
+        <button class="agrandir" type="button" data-image="images/attestations/ccna-2.webp" aria-label="Agrandir l'attestation : CCNA 2 (cours)"><img src="images/attestations/ccna-2.webp" width="1200" height="813" loading="lazy" alt=""></button>
+        <div><h3>CCNA 2 (cours)</h3><p>Cisco Networking Academy, novembre 2026</p><a href="https://www.netacad.com/recognitions/verify/487f6e57-4f63-4054-8d87-c358350bd2e0">Vérifier<span class="cache"> : CCNA 2 (cours)</span></a></div>
+      </article>
+      <article class="carte attestation">
+        <button class="agrandir" type="button" data-image="images/attestations/ccna-1.webp" aria-label="Agrandir l'attestation : CCNA 1 (cours)"><img src="images/attestations/ccna-1.webp" width="1200" height="813" loading="lazy" alt=""></button>
+        <div><h3>CCNA 1 (cours)</h3><p>Cisco Networking Academy, novembre 2026</p><a href="https://www.netacad.com/recognitions/verify/60c239cf-b8cc-4791-a1aa-0791bef8fc54">Vérifier<span class="cache"> : CCNA 1 (cours)</span></a></div>
+      </article>
+      <article class="carte attestation">
+        <button class="agrandir" type="button" data-image="images/attestations/cisco-cybersecurite.webp" aria-label="Agrandir l'attestation : Introduction to Cybersecurity"><img src="images/attestations/cisco-cybersecurite.webp" width="1200" height="927" loading="lazy" alt=""></button>
+        <div><h3>Introduction to Cybersecurity</h3><p>Cisco Networking Academy, juin 2026</p><a href="https://www.credly.com/badges/6e10a772-1d97-4308-8568-157053df2988">Vérifier<span class="cache"> : Introduction to Cybersecurity</span></a></div>
+      </article>
+      <article class="carte attestation">
+        <button class="agrandir" type="button" data-image="images/attestations/python-essentials.webp" aria-label="Agrandir l'attestation : Python Essentials 1"><img src="images/attestations/python-essentials.webp" width="1200" height="927" loading="lazy" alt=""></button>
+        <div><h3>Python Essentials 1</h3><p>Cisco Networking Academy, septembre 2025</p><a href="https://www.credly.com/badges/a5327ca2-9999-4440-abf0-d51dd5147f2e">Vérifier<span class="cache"> : Python Essentials 1</span></a></div>
+      </article>
+      <article class="carte attestation">
+        <button class="agrandir" type="button" data-image="images/attestations/html-essentials.webp" aria-label="Agrandir l'attestation : HTML Essentials"><img src="images/attestations/html-essentials.webp" width="1200" height="927" loading="lazy" alt=""></button>
+        <div><h3>HTML Essentials</h3><p>Cisco Networking Academy, septembre 2025</p><a href="https://www.credly.com/badges/0075b6a9-db67-4ac1-ad73-db7151fcd5c6">Vérifier<span class="cache"> : HTML Essentials</span></a></div>
+      </article>
+      <article class="carte attestation">
+        <button class="agrandir" type="button" data-image="images/attestations/css-essentials.webp" aria-label="Agrandir l'attestation : CSS Essentials"><img src="images/attestations/css-essentials.webp" width="1200" height="927" loading="lazy" alt=""></button>
+        <div><h3>CSS Essentials</h3><p>Cisco Networking Academy, octobre 2025</p><a href="https://www.credly.com/badges/e8f1c44c-6f67-43c2-9e06-a183dcce377a">Vérifier<span class="cache"> : CSS Essentials</span></a></div>
+      </article>
+    </div>
+  </section>
+
+  <section id="engagement">
+    <h2>Engagement</h2>
+    <p class="grand intro">La vie associative m'a appris à organiser, à communiquer et à travailler avec des gens de tous horizons.</p>
+    <div class="grille postes-grille">
+      <div>
+        <h3 class="or">AEBM Tétouan</h3>
+        <p>Association des étudiants et stagiaires burkinabè au Maroc</p>
+        <ul class="lignes postes">
+          <li><div><strong>Secrétaire général</strong>Depuis octobre 2026</div></li>
+          <li><button class="agrandir mini" type="button" data-image="images/attestations/aebm-culturel.webp" aria-label="Voir l'attestation : Chargé culturel"><img src="images/attestations/aebm-culturel.webp" width="1200" height="834" loading="lazy" alt=""></button><div><strong>Chargé culturel</strong>Mandat 2024–2025</div></li>
+          <li><button class="agrandir mini" type="button" data-image="images/attestations/aebm-socioculturel.webp" aria-label="Voir l'attestation : Chargé des activités socioculturelles"><img src="images/attestations/aebm-socioculturel.webp" width="1200" height="834" loading="lazy" alt=""></button><div><strong>Chargé des activités socioculturelles</strong>Mandat 2023–2024</div></li>
+          <li><button class="agrandir mini" type="button" data-image="images/attestations/journee-scientifique.webp" aria-label="Voir l'attestation : Journée scientifique"><img src="images/attestations/journee-scientifique.webp" width="1200" height="834" loading="lazy" alt=""></button><div><strong>Journée scientifique</strong>Organisation avec l'ASEGUIM, mai 2026</div></li>
+        </ul>
+      </div>
+      <div>
+        <h3 class="or">ASEET</h3>
+        <p>Association des stagiaires et étudiants étrangers à Tétouan</p>
+        <ul class="lignes postes">
+          <li><button class="agrandir mini" type="button" data-image="images/attestations/aseet-socioculturel.webp" aria-label="Voir l'attestation : Chargé socioculturel"><img src="images/attestations/aseet-socioculturel.webp" width="1200" height="834" loading="lazy" alt=""></button><div><strong>Chargé socioculturel</strong>Membre du bureau exécutif</div></li>
+          <li><button class="agrandir mini" type="button" data-image="images/attestations/aseet-communication.webp" aria-label="Voir l'attestation : Commission communication"><img src="images/attestations/aseet-communication.webp" width="1200" height="834" loading="lazy" alt=""></button><div><strong>Commission communication</strong>Membre, mandat 2024–2025</div></li>
+          <li><button class="agrandir mini" type="button" data-image="images/attestations/aseet-excellence.webp" aria-label="Voir l'attestation : Distinction d'excellence académique"><img src="images/attestations/aseet-excellence.webp" width="1200" height="834" loading="lazy" alt=""></button><div><strong>Distinction d'excellence académique</strong>Novembre 2026</div></li>
+        </ul>
+      </div>
+      <div>
+        <h3 class="or">EIS-Club</h3>
+        <p>Club des étudiants internationaux de l'ENSA Tétouan</p>
+        <ul class="lignes postes">
+          <li><button class="agrandir mini" type="button" data-image="images/attestations/eis-ambassadeur.webp" aria-label="Voir l'attestation : Ambassadeur du Burkina Faso"><img src="images/attestations/eis-ambassadeur.webp" width="1200" height="834" loading="lazy" alt=""></button><div><strong>Ambassadeur du Burkina Faso</strong>Accueil des nouveaux étudiants de la communauté</div></li>
+          <li><button class="agrandir mini" type="button" data-image="images/attestations/eis-secretaire.webp" aria-label="Voir l'attestation : Secrétaire aux affaires socioculturelles, sportives et touristiques"><img src="images/attestations/eis-secretaire.webp" width="1200" height="834" loading="lazy" alt=""></button><div><strong>Secrétaire aux affaires socioculturelles, sportives et touristiques</strong>Mandat 2024–2025</div></li>
+        </ul>
+      </div>
+      <div>
+        <h3 class="or">Concours</h3>
+        <p>Des défis relevés en équipe</p>
+        <ul class="lignes postes">
+          <li><div><strong>1re place au concours de projets de la CESAM Tanger</strong>Sur 8 équipes, présentation du projet devant le jury, juillet 2026</div></li>
+          <li><div><strong>2e place au hackathon de la CESAM Tanger</strong>Chatbot d'aide aux démarches administratives, juillet 2026</div></li>
+          <li><div><strong>Finaliste du concours de débat de l'AEBM</strong>Capitaine d'équipe, mai 2026</div></li>
+        </ul>
+      </div>
+    </div>
+  </section>
+
+  <section class="contact" id="contact">
+    <div class="panneau">
+    <h2>Mes contacts</h2>
+    <p class="grand">Un stage, un projet en cybersécurité, un dispositif embarqué à concevoir ou un besoin en design ? Écrivez-moi, je serai ravi d'en discuter.</p>
+    <div class="grille quatre">
+      <a class="moyen" href="mailto:abdoul.djalilou.professionnel@gmail.com"><svg viewBox="0 0 24 24" aria-hidden="true"><rect x="2.5" y="4.5" width="19" height="15" rx="2"/><path d="m3 6.5 9 6.5 9-6.5"/></svg>E-mail</a>
+      <a class="moyen" href="https://www.linkedin.com/in/compaore-abdoul-djalilou-80880b2b9"><svg viewBox="0 0 24 24" aria-hidden="true"><rect x="2.5" y="9" width="4" height="12"/><circle cx="4.5" cy="4.5" r="2"/><path d="M10 21V9h4v1.7A5 5 0 0 1 21.5 15v6h-4v-6a1.75 1.75 0 0 0-3.5 0v6z"/></svg>LinkedIn</a>
+      <a class="moyen" href="https://github.com/cybermindgold"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M15 22v-4a4.8 4.8 0 0 0-1-3.5c3 0 6-2 6-5.500.080-1.250-.270-2.480-1-3.500.280-1.150.280-2.350 0-3.500 0 0-1 0-3 1.500-2.640-.500-5.360-.500-8 0C6 2 5 2 5 2c-.300 1.150-.300 2.350 0 3.500A5.400 5.400 0 0 0 4 9c0 3.500 3 5.500 6 5.500-.390.490-.680 1.050-.850 1.650-.170.600-.220 1.230-.150 1.850v4"/><path d="M9 18c-4.510 2-5-2-7-2"/></svg>GitHub</a>
+      <a class="moyen" href="CV_Abdoul_Djalilou_Compaore.pdf" download><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 3v12m-5-5 5 5 5-5M4 20.500h16"/></svg>CV</a>
+    </div>
+    <p class="adresse">abdoul.djalilou.professionnel@gmail.com</p>
+    </div>
+  </section>
+</main>
+
+<footer class="code">© 2026 Abdoul Djalilou Compaoré</footer>
+
+<dialog id="lecteur" aria-label="Vidéo du projet">
+  <form method="dialog"><button class="bouton contour">Fermer</button></form>
+  <video controls playsinline preload="none"></video>
+</dialog>
+<dialog id="visionneuse" aria-label="Image agrandie">
+  <form method="dialog"><button class="bouton contour">Fermer</button></form>
+  <img alt="">
+</dialog>
+<script src="script.js"></script>
+</body>
+</html>
